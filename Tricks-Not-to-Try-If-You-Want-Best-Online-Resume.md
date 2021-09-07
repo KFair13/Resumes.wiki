@@ -4,8 +4,9 @@ Resume writers, career experts, and bloggers profusely share tips and advice on 
 
 **Copying and pasting phrases from the job description**
 Forbes insists that you definitely should read the job description prior to adjusting your resume for the position. You should not, however, copy the entire phrases out of it into your resume. This doesn’t demonstrate your value as a professional and will never evoke the interest in inviting you out for an interview.
+
 **Hiding employment gaps using a functional resume**
 Some experts recommend using a functional resume to conceal the gaps you have had in your career history. There are two major points in this rule. Firstly, career gaps are not a “red flag” for employers these days as almost everyone has them. Someone moved, someone retrained for a new qualification and someone simply struggled to find a new job fast. So, most of the employers [resume writing services](https://resumesontime.net/) are fine with them – as soon as you’re ready to give a proper reasoning.
-Secondly, most of the recruiters suspect that the applicant has something to conceal when he uses a functional resume, and this doesn’t evoke trust from the very beginning.
+
 **Listing a completed degree if you haven’t obtained it yet**
 If you work your way towards the desired degree, it’s necessary to specify that your learning is currently in progress and put month and year when you’re planning to get a degree. Many applicants do this mistake not because they want [federal resume writers](https://resumesontime.net/federal-resume-writing-services/) to cheat, but simply because they mess up the coursework done and the degree. HR department can turn out to be not that loyal, though, and reject your application because of the lie.
